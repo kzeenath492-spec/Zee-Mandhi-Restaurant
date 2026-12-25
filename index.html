@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zee Mandhi Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1>🔥 Zee Mandhi Restaurant</h1>
+    <button id="cart-btn" onclick="toggleCart()">
+      🛒 Cart (<span id="cart-count">0</span>)
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Authentic Smoked Arabic Mandhi</h2>
+    <p>Hot & Fresh basmati rice with tender meat delivered to your door.</p>
+    <a href="#menu" class="btn">Order Now</a>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu-section">
+    <h2>Our Special Menu</h2>
+    <div class="menu-grid" id="menu-list">
+      <!-- JavaScript inga cards generate pannum -->
+    </div>
+  </section>
+
+  <!-- Cart Sidebar -->
+  <aside id="cart-sidebar" class="cart-sidebar hidden">
+    <div class="cart-header">
+      <h3>Your Order</h3>
+      <button onclick="toggleCart()">✖</button>
+    </div>
+    <div id="cart-items"></div>
+    <div class="cart-footer">
+      <p>Total: ₹<span id="cart-total">0</span></p>
+      <button class="btn checkout-btn" onclick="checkout()">Place Order</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>

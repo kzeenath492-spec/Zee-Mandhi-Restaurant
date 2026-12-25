@@ -2,7 +2,7 @@ const menuData = [
   {
     id: 1,
     name: "Al Faham Chicken Mandhi",
-    image: "images/alfaham-chicken.jpg",
+    image: "alfaham-chicken.jpg",
     variants: [
       { label: "Quarter (1 Pax)", price: 220 },
       { label: "Half (2 Pax)", price: 420 },
@@ -12,7 +12,7 @@ const menuData = [
   {
     id: 2,
     name: "Mutton Juicy Mandhi",
-    image: "images/juicy mandhi.jpg",
+    image: "juicy mandhi.jpg",
     variants: [
       { label: "Quarter (1 Pax)", price: 320 },
       { label: "Half (2 Pax)", price: 620 },
@@ -22,7 +22,7 @@ const menuData = [
   {
     id: 3,
     name: "Honey Chilli Mandhi",
-    image: "images/honey-chilli-mandhi.jpg",
+    image: "honey-chilli-mandhi.jpg",
     variants: [
       { label: "Quarter (1 Pax)", price: 240 },
       { label: "Half (2 Pax)", price: 460 },
@@ -32,7 +32,7 @@ const menuData = [
   {
     id: 4,
     name: "Al Faham Chicken",
-    image: "images/chicken mandhi.jpg",
+    image: "chicken mandhi.jpg",
     variants: [
       { label: "Quarter (1 Pax)", price: 180 },
       { label: "Half (2 Pax)", price: 340 }
@@ -41,7 +41,7 @@ const menuData = [
   {
     id: 5,
     name: "Peri Peri Chicken Wings",
-    image: "images/peri-peri wings.jpg",
+    image: "peri-peri wings.jpg",
     variants: [
       { label: "6 pcs", price: 220 },
       { label: "12 pcs", price: 420 }
@@ -50,7 +50,7 @@ const menuData = [
   {
     id: 6,
     name: "Chicken Lollipop",
-    image: "images/chicken lollipop.jpg",
+    image: "chicken lollipop.jpg",
     variants: [
       { label: "6 pcs", price: 200 },
       { label: "12 pcs", price: 380 }
@@ -59,7 +59,7 @@ const menuData = [
   {
     id: 7,
     name: "Mutton Seekh Kebab",
-    image: "images/mutton seekh kebab.jpg",
+    image: "mutton seekh kebab.jpg",
     variants: [
       { label: "Regular", price: 290 }
     ]
@@ -67,7 +67,7 @@ const menuData = [
   {
     id: 8,
     name: "Loaded Cheese Fries",
-    image: "images/loaded cheese fries.jpg",
+    image: "loaded cheese fries.jpg",
     variants: [
       { label: "Regular", price: 160 }
     ]
@@ -75,7 +75,7 @@ const menuData = [
   {
     id: 9,
     name: "Mutton Kuzhi Mandhi",
-    image: "images/mutton kuzihi mandhi.jpg",
+    image: "mutton kuzihi mandhi.jpg",
     variants: [
       { label: "Quarter (1 Pax)", price: 450 },
       { label: "Half (2 Pax)", price: 850 },
@@ -85,7 +85,7 @@ const menuData = [
   {
     id: 10,
     name: "Faham Mandhi",
-    image: "images/chicken mandhi.jpg",
+    image: "chicken mandhi.jpg",
     variants: [
       { label: "Quarter (1 Pax)", price: 320 },
       { label: "Half (2 Pax)", price: 620 }
@@ -103,7 +103,7 @@ const menuData = [
   {
     id: 12,
     name: "Prawns Mandhi",
-    image: "images/prawn mandhi.jpg",
+    image: "prawn mandhi.jpg",
     variants: [
       { label: "Quarter (1 Pax)", price: 420 },
       { label: "Half (2 Pax)", price: 800 }
@@ -112,7 +112,7 @@ const menuData = [
   {
     id: 13,
     name: "Family Platter (4 members)",
-    image: "images/alfaham-chicken.jpg",
+    image: "alfaham-chicken.jpg",
     variants: [
       { label: "4 Pax Platter", price: 1199 }
     ]
@@ -120,7 +120,7 @@ const menuData = [
   {
     id: 14,
     name: "Couples Combo (2 members)",
-    image: "images/chicken mandhi.jpg",
+    image: "chicken mandhi.jpg",
     variants: [
       { label: "2 Pax Combo", price: 649 }
     ]
@@ -128,7 +128,7 @@ const menuData = [
   {
     id: 15,
     name: "Chicken Shawarma",
-    image: "images/Chicken-Shawarma.jpg",
+    image: "Chicken-Shawarma.jpg",
     variants: [
       { label: "Roll", price: 120 },
       { label: "Plate", price: 180 }
@@ -137,7 +137,7 @@ const menuData = [
   {
     id: 16,
     name: "Extra Garlic Mayo",
-    image: "images/garlic mayo.jpg",
+    image: "garlic mayo.jpg",
     variants: [
       { label: "Cup", price: 30 }
     ]
@@ -145,7 +145,7 @@ const menuData = [
   {
     id: 17,
     name: "Kuboos",
-    image: "images/kuboos.jpg",
+    image: "kuboos.jpg",
     variants: [
       { label: "2 pcs", price: 20 }
     ]
@@ -153,7 +153,7 @@ const menuData = [
   {
     id: 18,
     name: "Mint Lime",
-    image: "images/mint lime.jpg",
+    image: "mint lime.jpg",
     variants: [
       { label: "Glass", price: 60 }
     ]
@@ -161,7 +161,7 @@ const menuData = [
   {
     id: 19,
     name: "Fresh Juice",
-    image: "images/fresh juice.jpg",
+    image: "fresh juice.jpg",
     variants: [
       { label: "Glass", price: 80 }
     ]
@@ -169,7 +169,7 @@ const menuData = [
   {
     id: 20,
     name: "Kunafa",
-    image: "images/kunafa.jpg",
+    image: "kunafa.jpg",
     variants: [
       { label: "Slice", price: 190 }
     ]
@@ -177,7 +177,7 @@ const menuData = [
   {
     id: 21,
     name: "Gulab Jamun",
-    image: "images/gulab jamun.jpg",
+    image: "gulab jamun.jpg",
     variants: [
       { label: "2 pcs", price: 70 }
     ]
